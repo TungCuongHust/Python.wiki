@@ -4,3 +4,5 @@
 ### Thực hiện tác vụ xử lý.
 - Thực hiện tác vụ xử lý (operation) tốn nhiều tài nguyên CPU. 
 - Một phép convolution này mặc định sẽ convolve ma trận 3x3 với một ảnh kích thước 128x128. Như vậy, số phép tính cần thiện hiện: 126 * 126 * (3 * 3 + 1) = 158760 phép toán (nhân và cộng). Vậy ta chỉ cần 10 operation này để có hơn 1 triệu phép tính.
+
+refer: https://minhng.info/python/so-sanh-hieu-suat-multi-thread-va-multi-process-python.html
